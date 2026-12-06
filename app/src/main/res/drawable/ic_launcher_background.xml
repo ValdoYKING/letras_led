@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Fondo del icono adaptativo.
+  Degradado radial oscuro de marca + halo lima tenue detrás del logotipo.
+  Se dibuja a sangre completa (108x108): el launcher aplica la máscara.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Base: viñeta de tinta -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="40"
+                android:gradientRadius="82"
+                android:startColor="#FF1C2129"
+                android:endColor="#FF08090B" />
+        </aapt:attr>
+    </path>
+
+    <!-- Halo lima eléctrico tras el panel -->
+    <path android:pathData="M54,54m-42,0a42,42 0 1,0 84,0a42,42 0 1,0 -84,0z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="42"
+                android:startColor="#38C8FF3E"
+                android:centerColor="#14C8FF3E"
+                android:endColor="#00C8FF3E" />
+        </aapt:attr>
+    </path>
+</vector>

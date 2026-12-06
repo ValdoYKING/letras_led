@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+      Tema de arranque. Con minSdk 31 los atributos de splash screen son nativos:
+      no hace falta la librería androidx.core:core-splashscreen. El sistema pinta
+      este icono mientras arranca el proceso; después MainActivity muestra la
+      splash animada en Compose, que enlaza visualmente sin salto.
+    -->
+    <style name="Theme.Letrasled" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:windowSplashScreenBackground">@color/ink_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/ink_black</item>
+        <item name="android:windowSplashScreenAnimationDuration">500</item>
+    </style>
+</resources>
